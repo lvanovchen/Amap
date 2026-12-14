@@ -1,0 +1,5 @@
+export const DRAW_KEY = Symbol('draw')
+export const CLUSTER_KEY = Symbol('cluster')
+export const POI_SEARCH_KEY = Symbol('poiSearch')
+export const GEOLOCATION_KEY = Symbol('geolocation')
+export const TOAST_KEY = Symbol('toast')
